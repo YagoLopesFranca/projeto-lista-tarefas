@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Minhas Tarefas</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="dynamic-phrase">
+        <p id="phrase-biblical"></p>
+
+        <h1>Minhas Tarefas</h1>
+        <p id="date"></p>
+      </div>
+
+      <div class="container-tabs">
+        <button type="button" id="tasks-day">Tarefas do Dia a Dia</button>
+        <button type="button" id="tasks-study">Tarefas de Estudos</button>
+      </div>
+
+      <section class="main">
+        <input
+          id="input-task"
+          type="text"
+          placeholder="Adicionar Tarefas"
+          autocomplete="off"
+        />
+
+        <div class="main-divButton">
+          <button type="button" id="btn-add" aria-label="Adicionar tarefa">
+            Adicionar
+          </button>
+        </div>
+
+        <ul id="list-tasks"></ul>
+      </section>
+
+      <footer>
+        <p>Desenvolvido por Yago Lopes</p>
+      </footer>
+    </div>
+
+    <script src="phrase-biblical.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
